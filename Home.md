@@ -1,1 +1,1 @@
-Welcome to the PyMod wiki!
+Welcome to the SPMod wiki!
