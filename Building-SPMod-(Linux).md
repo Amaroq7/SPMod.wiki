@@ -1,6 +1,6 @@
 # Building SPMod (Linux)
 ## Requirements
-- [libc++ & libc++abi](https://github.com/Amaroq7/SPMod/wiki/Building-libcxx&-libcxxabi)
+- [libc++ & libc++abi](https://github.com/Amaroq7/SPMod/wiki/Building-libcxx-&-libcxxabi)
 - Meson 0.36+
 - Ninja
 - Clang 5.0+ (GCC will be supported in the future)
