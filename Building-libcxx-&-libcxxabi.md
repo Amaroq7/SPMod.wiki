@@ -1,6 +1,6 @@
 # Building libc++ & libc++abi
 ## Why are they needed?
-They're mandatory not to depend on GCC's `libstdc++` which is bundled with HLDS by default and doesn't support C++17 features required by SPMod. The other option is to remove it to use system's default one, but linux server editions usually don't have the latest software available, so there's no guarantee that it supports C++17 features.
+They're mandatory not to depend on GCC's `libstdc++` which is bundled with HLDS by default and doesn't support C++17 features required by SPMod. The other option is to remove it to use system's default one, but linux server editions usually don't have the latest software available, so there's no guarantee that it supports C++17.
 ## Requirements
 - GIT
 - CMake 3.4.3+
