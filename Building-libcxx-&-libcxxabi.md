@@ -5,7 +5,7 @@ They're mandatory not to depend on GCC's `libstdc++` which is bundled with HLDS 
 - GIT
 - CMake 3.4.3+
 - Ninja
-- Clang
+- Clang 5+
 ## Building
 1. Clone **LLVM** repository\
 `git clone -b release_60 https://github.com/llvm-mirror/llvm.git`
