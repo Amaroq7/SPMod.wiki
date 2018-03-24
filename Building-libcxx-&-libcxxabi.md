@@ -32,5 +32,7 @@ Only follow these steps if you're willing to compile SPMod using **Clang**.
 7.1. _build_/include/c++/v1\
 7.2. _build_/lib/libc++abi.so.1.0\
 7.3. _build_/lib/libc++.so.1.0\
-7.4. _build_/lib/libc++experimental.a
+7.4. _build_/lib/libc++abi.a\
+7.4. _build_/lib/libc++.a\
+7.5. _build_/lib/libc++experimental.a
 8. Go to [here](https://github.com/Amaroq7/SPMod/wiki/Building-SPMod-(Linux)#clang).
