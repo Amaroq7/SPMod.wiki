@@ -1,4 +1,5 @@
 # Building libc++ & libc++abi
+Only follow these steps if you're willing to compile SPMod using **Clang**.
 ## Requirements
 - Git
 - CMake 3.4.3+
@@ -32,3 +33,4 @@
 7.2. _build_/lib/libc++abi.so.1.0\
 7.3. _build_/lib/libc++.so.1.0\
 7.4. _build_/lib/libc++experimental.a
+8. Go to [here](https://github.com/Amaroq7/SPMod/wiki/Building-SPMod-(Linux)#clang).
