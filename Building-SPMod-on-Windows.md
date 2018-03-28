@@ -1,4 +1,4 @@
-# Building SPMod (Windows)
+# Building SPMod on Windows
 Instructions for building SPMod on Windows using MSVC.
 
 ## Requirements
