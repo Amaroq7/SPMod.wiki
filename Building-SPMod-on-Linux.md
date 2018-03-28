@@ -1,4 +1,4 @@
-# Building SPMod (Linux)
+# Building SPMod on Linux
 Instructions for building SPMod on Linux using Clang and GCC.
 
 ## Requirements
