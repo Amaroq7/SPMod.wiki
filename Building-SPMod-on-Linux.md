@@ -1,3 +1,11 @@
+# Overview
+- [Building SPMod on Linux](#building-spmod-on-linux)
+  - [Requirements](#requirements)
+  - [Prerequisites](#prerequisites)
+  - [Building](#building)
+    - [Clang](#clang)
+    - [GCC](#gcc)
+  - [Conclusion](#conclusion)
 # Building SPMod on Linux
 Instructions for building SPMod on Linux using Clang and GCC.
 
@@ -7,23 +15,26 @@ Instructions for building SPMod on Linux using Clang and GCC.
 - Git
 - Compiler fully supporting C++17
   - Clang 5+
-    - [libc++ & libc++abi](https://github.com/Amaroq7/SPMod/wiki/Building-libcxx-&-libcxxabi)
+    - [libcxx & libcxxabi](https://github.com/Amaroq7/SPMod/wiki/Building-libcxx-&-libcxxabi)
     - LLVM linker (optional)
   - GCC 7+
 ## Prerequisites
 1. Clone **SPMod** repository\
 `git clone --recursive https://github.com/Amaroq7/SPMod.git`
 2. Create folder inside **SPMod** repository called _build_
+3. **(Clang only)** Build [libcxx & libcxxabi](https://github.com/Amaroq7/SPMod/wiki/Building-libcxx-&-libcxxabi).
 ## Building
 ### Clang
-1. Place following files in _build_ directory
-   - `libc++abi.so.1.0` and rename it to `libc++abi.so.1`
-   - `libc++.so.1.0` and rename it to `libc++.so.1`
-   - `libc++experimental.a`
-   - `libc++abi.a`
-   - `libc++.a`
+1. Copy following files to _build_ folder:
+   - `/path/to/libcxxabi_build/lib/libc++abi.so.1.0` and rename it to `libc++abi.so.1`,
+   - `/path/to/libcxxabi_build/lib/libc++abi.a`,
+   - `/path/to/libcxx_build/lib/libc++.so.1.0` and rename it to `libc++.so.1`,
+   - `/path/to/libcxx_build/lib/libc++.a`,
+   - `/path/to/libcxx_build/lib/libc++experimental.a`.
 
-2. Copy content of `<llvm_build_dir>/include/c++/v1` to `SPMod/include/llvm`
+2. Copy content of following folders into `include/llvm` folder:
+   - `/path/to/libcxx/include/*`,
+   - `/path/to/libcxxabi/include/*`.
 3. Enter _build_ directory
 4. Generate initial build files\
 `meson .. .`
@@ -36,7 +47,7 @@ default: **debug**\
 `meson configure -Dbuildtype=type` e.g. `meson configure -Dbuildtype=release`
 8. Check configuration\
 `meson configure`
-9. If everything's ok, build\
+9. Build\
 `ninja`
 ### GCC
 1. Enter _build_ directory
@@ -53,5 +64,8 @@ default: **debug**\
 `meson configure -Dbuildtype=type` e.g. `meson configure -Dbuildtype=release`
 6. Check configuration\
 `meson configure`
-7. If everything's ok, build\
+7. Build\
 `ninja`
+
+## Conclusion
+If all the steps above have been completed, compiled binary should be present in ```/path/to/spmod/build/src```.
