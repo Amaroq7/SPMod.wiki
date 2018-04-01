@@ -46,4 +46,4 @@ Some Linux distributions may have named clang differently by adding version as s
 `ninja`
 
 ## Conclusion
-If you have successfully completed all the steps above, you can follow [here](https://github.com/Amaroq7/SPMod/wiki/Building-SPMod-(Linux)#clang), otherwise please follow those steps more carefully or open an issue if you have any questions.
+If you have successfully completed all the steps above, you can follow [here](https://github.com/Amaroq7/SPMod/wiki/Building-SPMod-on-Linux#clang), otherwise please follow those steps more carefully or open an issue if you have any questions.
