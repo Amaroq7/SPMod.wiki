@@ -38,16 +38,14 @@ Instructions for building SPMod on Linux using Clang and GCC.
 3. Enter _build_ directory
 4. Generate initial build files\
 `meson .. .`
-5. Set C++17 and C11 standard\
-`meson configure -Dcpp_std=c++17 -Dc_std=c11`
-6. **(Optional)** If you wish to build SPMod by linking it dynamically which results in smaller size\
+5. **(Optional)** If you wish to build SPMod by linking it dynamically which results in smaller size\
 `meson configure -Ddynamic_link=true`
-7. To change build type (plain, debug, debugoptimized, release, minsize)\
+6. To change build type (plain, debug, debugoptimized, release, minsize)\
 default: **debug**\
 `meson configure -Dbuildtype=type` e.g. `meson configure -Dbuildtype=release`
-8. Check configuration\
+7. Check configuration\
 `meson configure`
-9. Build\
+8. Build\
 `ninja`
 ### GCC
 1. Enter _build_ directory
