@@ -27,7 +27,7 @@ Some Linux distributions may have named clang differently by adding version as s
 **For Clang 6.0**\
 `export CC=clang-6.0 CXX=clang++-6.0`
 4. **(Optional)** Overwrite default linker\
-`ln -sf /path/to/ld.lld /usr/bin/ld`
+`ln -sf /path/to/ld.lld /usr/bin/ld`\
 **Notice**\
 Some Linux distributions may have named linker differently by adding version as suffix, f.e.\
 **For Clang 5.0**\
