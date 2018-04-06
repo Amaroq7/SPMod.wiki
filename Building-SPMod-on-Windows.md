@@ -16,17 +16,15 @@ Instructions for building SPMod on Windows using MSVC.
 2. Change dir to your SPMod build dir\
 `cd <spmod_build_dir>`
 3. Generate initial build files\
-`meson .. .`
-4. Set **plain** build\
-`meson configure --buildtype plain`
-5. **(Optional)** If you wish to build SPMod by linking it dynamically which results in smaller size\
+`meson .. . --buildtype plain`
+4. **(Optional)** If you wish to build SPMod by linking it dynamically which results in smaller size\
 **\*Warning\*** Requires to have **Microsoft Visual C++ Redistributable for Visual Studio 2017** installed\
 default: **false**\
 `meson configure -Ddynamic_link=true`
-6. **(Optional)** To change build type to release\
+5. **(Optional)** To change build type to release\
 default: **true** (debug)\
 `meson configure -Dwindebug=false`
-7. Check configuration\
+6. Check configuration\
 `meson configure`
 8. If everything's ok, build\
 `ninja`
