@@ -5,5 +5,5 @@ If a game is unsupported that means no one finds interest to support the game. S
 Until someone decide to do so.
 ## Can I write module for a game / mod I want to be supported?
 Feel free to do it, but to have module merged into SPMod code must meet these requirements:
-- be written using modern standards C++11/14/17 and C11,
+- be written using modern standard C++17 and C11,
 - be actively maintained, if the game gets updated, so does the module
