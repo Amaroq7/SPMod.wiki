@@ -18,7 +18,7 @@ Instructions for building SPMod on Windows using MSVC.
 3. Generate initial build files\
 `meson .. .`
 4. Set **plain** build\
-`meson configure -Dbuildtype=plain`
+`meson configure --buildtype plain`
 5. **(Optional)** If you wish to build SPMod by linking it dynamically which results in smaller size\
 **\*Warning\*** Requires to have **Microsoft Visual C++ Redistributable for Visual Studio 2017** installed\
 default: **false**\
