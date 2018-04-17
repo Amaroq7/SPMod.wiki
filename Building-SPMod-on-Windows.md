@@ -14,7 +14,7 @@ Instructions for building SPMod on Windows using MSVC.
 1. Run **x86 Native Tools Command Prompt for VS 2017**
 
 2. Change dir to your SPMod build dir\
-`cd <spmod_build_dir>`
+`cd <spmod_repo_dir>\build`
 3. Generate initial build files\
 `meson .. . --buildtype plain`
 4. **(Optional)** If you wish to build SPMod by linking it dynamically which results in smaller size\
