@@ -5,18 +5,20 @@ SPMod is a [Metamod's](https://github.com/theAsmodai/metamod-r) plugin which is 
 #### Implemented
 - Plugin system
 - Forward system
+- Native system
 - Global object which gives access to other components of SPMod
 - Logging system (partially)
   - Log messages to file (undone)
+- Cvar system
+  - Tracing cvars (undone)
+- Formatting
 #### Not implemented 
 - Tasks system
 - Creating natives by plugins
-- Formatting
 - Translator system
 - Commands system
 - (Log)Event system
 - Menu system
-- Cvar system
 - File system
 - String natives
 - Modules for supported games
