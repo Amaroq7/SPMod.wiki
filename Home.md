@@ -12,9 +12,9 @@ SPMod is a [Metamod's](https://github.com/theAsmodai/metamod-r) plugin which is 
 - Cvar system
   - Tracing cvars (undone)
 - Formatting
+- Creating natives by plugins
 #### Not implemented 
 - Tasks system
-- Creating natives by plugins
 - Translator system
 - Commands system
 - (Log)Event system
