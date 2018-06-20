@@ -5,7 +5,7 @@ Instructions for building SPMod on Windows using MSVC.
 - [Meson 0.44+](https://github.com/mesonbuild/meson/releases)
 - Ninja (Bundled with meson)
 - Git
-- [Visual Studio Build Tools](http://landinghub.visualstudio.com/visual-cpp-build-tools)
+- [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/)
 ## Prerequisites
 1. Clone **SPMod** repository\
 `git clone --recursive https://github.com/Amaroq7/SPMod.git`
