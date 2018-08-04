@@ -39,7 +39,7 @@ Instructions for building SPMod on Linux using Clang and GCC.
 4. Generate initial build files\
 `meson .. .`
 5. **(Optional)** If you wish to build SPMod by linking it dynamically which results in smaller size\
-`meson configure -Ddynamic_link=true`
+`meson configure -D linktype=dynamic`
 6. To change build type (plain, debug, debugoptimized, release, minsize)\
 default: **debug**\
 `meson configure -Dbuildtype=type` e.g. `meson configure -Dbuildtype=release`
