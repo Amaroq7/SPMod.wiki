@@ -59,7 +59,7 @@ default: **debug**\
 `meson configure -Ddynamic_link=true`
 5. To change build type (plain, debug, debugoptimized, release, minsize)\
 default: **debug**\
-`meson configure -Dbuildtype=type` e.g. `meson configure -Dbuildtype=release`
+`meson configure -D buildtype=type` e.g. `meson configure -D buildtype=release`
 6. Check configuration\
 `meson configure`
 7. Build\
