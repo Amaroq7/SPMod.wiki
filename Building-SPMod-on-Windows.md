@@ -20,7 +20,7 @@ Instructions for building SPMod on Windows using MSVC.
 4. **(Optional)** If you wish to build SPMod by linking it dynamically which results in smaller size\
 **\*Warning\*** Requires to have **Microsoft Visual C++ Redistributable for Visual Studio 2017** installed\
 default: **false**\
-`meson configure -Ddynamic_link=true`
+`meson configure -D linktype=dynamic`
 5. **(Optional)** To change build type to release\
 default: **true** (debug)\
 `meson configure -Dwindebug=false`
