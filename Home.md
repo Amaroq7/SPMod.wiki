@@ -14,16 +14,17 @@ SPMod is a [Metamod's](https://github.com/theAsmodai/metamod-r) plugin which is 
 - Formatting
 - Creating natives by plugins
 - Commands system
-#### Not implemented 
 - Tasks system
+- Cvar Manager
+- Menu system
+#### Not implemented 
 - Translator system
 - (Log)Event system
-- Menu system
 - File system
 - String natives
 - Querying for modules
-- Cvar Manager
 - Modules for supported games
+- Games' modules (cstrike / czero, dod, tfc)
 
 # Supported games (in future)
 None of those games are currently supported due to current state of SPMod.
