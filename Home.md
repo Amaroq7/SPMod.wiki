@@ -1,5 +1,5 @@
 # What is SPMod?
-SPMod is a [Metamod's](https://github.com/theAsmodai/metamod-r) plugin which is intended to be used as plugin system for Half-Life 1 game and its derivatives. It uses [SourcePawn](https://github.com/alliedmodders/sourcepawn) as scripting language and allows to change completely the rules of a game or can ease the server administration by adding commands. SPMod's abilites can be extended by writing extensions, known as modules.
+SPMod is a [Metamod's](https://github.com/theAsmodai/metamod-r) plugin which is intended to be used as plugin system for Half-Life 1 game and its derivatives. SPMod's abilites can be extended by writing extensions, known as modules.
 
 # Current state
 #### Implemented
@@ -9,7 +9,6 @@ SPMod is a [Metamod's](https://github.com/theAsmodai/metamod-r) plugin which is 
 - Global object which gives access to other components of SPMod
 - Logging system
 - Cvar system
-- Formatting
 - Creating natives by plugins
 - Commands system
 - Tasks system
